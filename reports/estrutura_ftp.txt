@@ -1,0 +1,125 @@
+
+============================================================
+/
+============================================================
+  41 itens
+    CIH
+    CIHA
+    CODDS
+    GALNacional
+    HFSE-CGU
+    NEMS
+    PNI
+    PainelExecutivo
+    SIOPS
+    SIPNI
+    Siab
+    agvigsan
+    aih_apac_ident
+    atendimento
+    caderno
+    cartaosus
+    catalogo
+    cgsi Brasilia
+    cnes
+    degerts
+    diapt
+    dimss
+    dissemin
+    dmss
+    dumpesus
+    ftpbolsa
+    getr
+    hemovida
+    hemovida_web
+    hiperdia
+
+============================================================
+/dissemin
+============================================================
+  2 itens
+    publicos
+    restritos
+
+============================================================
+/dissemin/publicos
+============================================================
+  25 itens
+    ANS
+    CIH
+    CIHA
+    CMD
+    CNES
+    Dados_Abertos
+    ESUSNOTIFICA
+    EXTR ESP
+    IBGE
+    PCE
+    PNI
+    Pesquisas
+    RESP
+    SIASUS
+    SIHSUS
+    SIM
+    SINAN
+    SINASC
+    SISCAN
+    SISPRENATAL
+    TABDOS
+    TABNET
+    TABWIN
+    painel_oncologia
+    uploads
+
+============================================================
+/dissemin/publicos/SINAN
+============================================================
+  3 itens
+    AUXILIAR
+    DADOS
+    DOCS
+
+============================================================
+/dissemin/publicos/SINAN/DADOS
+============================================================
+  2 itens
+    FINAIS
+    PRELIM
+
+============================================================
+/dissemin/publicos/SINAN/DADOS/FINAIS
+============================================================
+  741 itens
+  arquivos CHAG*: 23
+    CHAGBR00.dbc
+    CHAGBR01.dbc
+    CHAGBR02.dbc
+    CHAGBR03.dbc
+    CHAGBR04.dbc
+    CHAGBR05.dbc
+    CHAGBR06.dbc
+    CHAGBR07.dbc
+    CHAGBR08.dbc
+    CHAGBR09.dbc
+    CHAGBR10.dbc
+    CHAGBR11.dbc
+    CHAGBR12.dbc
+    CHAGBR13.dbc
+    CHAGBR14.dbc
+    CHAGBR15.dbc
+    CHAGBR16.dbc
+    CHAGBR17.dbc
+    CHAGBR18.dbc
+    CHAGBR19.dbc
+    CHAGBR20.dbc
+    CHAGBR21.dbc
+    CHAGBR22.dbc
+
+============================================================
+/dissemin/publicos/SINAN/DADOS/PRELIM
+============================================================
+  356 itens
+  arquivos CHAG*: 3
+    CHAGBR23.dbc
+    CHAGBR24.dbc
+    CHAGBR25.dbc

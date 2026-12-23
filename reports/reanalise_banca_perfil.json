@@ -1,0 +1,173 @@
+{
+ "serie": {
+  "2004|AL": {
+   "casos": 15,
+   "municipios": 8
+  },
+  "2021|PB": {
+   "casos": 1,
+   "municipios": 1
+  },
+  "2022|PB": {
+   "casos": 10,
+   "municipios": 8
+  },
+  "2002|AL": {
+   "casos": 10,
+   "municipios": 6
+  },
+  "2006|AL": {
+   "casos": 7,
+   "municipios": 5
+  },
+  "2002|PB": {
+   "casos": 1,
+   "municipios": 1
+  },
+  "2006|PE": {
+   "casos": 65,
+   "municipios": 27
+  },
+  "2004|PE": {
+   "casos": 51,
+   "municipios": 22
+  },
+  "2001|PB": {
+   "casos": 2,
+   "municipios": 1
+  },
+  "2025|PB": {
+   "casos": 4,
+   "municipios": 4
+  },
+  "2019|PE": {
+   "casos": 29,
+   "municipios": 3
+  },
+  "2018|PB": {
+   "casos": 3,
+   "municipios": 3
+  },
+  "2004|PB": {
+   "casos": 28,
+   "municipios": 18
+  },
+  "2011|PE": {
+   "casos": 5,
+   "municipios": 3
+  },
+  "2006|PB": {
+   "casos": 25,
+   "municipios": 10
+  },
+  "2025|PE": {
+   "casos": 1,
+   "municipios": 1
+  },
+  "2001|AL": {
+   "casos": 6,
+   "municipios": 5
+  },
+  "2010|PE": {
+   "casos": 9,
+   "municipios": 3
+  },
+  "2005|PB": {
+   "casos": 36,
+   "municipios": 16
+  },
+  "2024|PE": {
+   "casos": 1,
+   "municipios": 1
+  },
+  "2024|PB": {
+   "casos": 1,
+   "municipios": 1
+  },
+  "2005|AL": {
+   "casos": 16,
+   "municipios": 5
+  },
+  "2005|PE": {
+   "casos": 56,
+   "municipios": 24
+  },
+  "2000|PE": {
+   "casos": 1,
+   "municipios": 1
+  },
+  "2023|PB": {
+   "casos": 4,
+   "municipios": 4
+  },
+  "2003|PE": {
+   "casos": 74,
+   "municipios": 36
+  },
+  "2001|PE": {
+   "casos": 2,
+   "municipios": 2
+  },
+  "2003|AL": {
+   "casos": 11,
+   "municipios": 7
+  },
+  "2002|PE": {
+   "casos": 54,
+   "municipios": 21
+  },
+  "2003|PB": {
+   "casos": 16,
+   "municipios": 12
+  }
+ },
+ "perfil": {
+  "2000-2006": {
+   "casos": 476,
+   "municipios_ano": 227,
+   "idade_40+": 349,
+   "idade_mediana": 50.0,
+   "idade_nula": 2,
+   "dias>120": 152,
+   "dias>365": 82,
+   "exame_direto_pos": 38,
+   "febre": 95,
+   "febre_e_direto": 15,
+   "febre_e_direto_uf": {
+    "PB": 4,
+    "AL": 4,
+    "PE": 7
+   },
+   "febre_e_direto_mun": 12,
+   "compativel": 84,
+   "compativel_mun": 68,
+   "compativel_uf": {
+    "AL": 16,
+    "PB": 20,
+    "PE": 48
+   }
+  },
+  "2007-2025": {
+   "casos": 68,
+   "municipios_ano": 32,
+   "idade_40+": 29,
+   "idade_mediana": 36.5,
+   "idade_nula": 2,
+   "dias>120": 3,
+   "dias>365": 0,
+   "exame_direto_pos": 29,
+   "febre": 27,
+   "febre_e_direto": 16,
+   "febre_e_direto_uf": {
+    "PE": 16
+   },
+   "febre_e_direto_mun": 4,
+   "compativel": 41,
+   "compativel_mun": 17,
+   "compativel_uf": {
+    "PE": 31,
+    "PB": 10
+   }
+  }
+ }
+}

@@ -1,0 +1,646 @@
+[
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2001,
+  "modo_busca": "padrao",
+  "params": {}
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2001,
+  "modo_busca": "padrao",
+  "params": {}
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2002,
+  "modo_busca": "classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 1,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2002,
+  "modo_busca": "classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.1,
+   "max_depth": 3,
+   "n_estimators": 300
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2003,
+  "modo_busca": "classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2003,
+  "modo_busca": "classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2004,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2004,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.1,
+   "max_depth": 5,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2005,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2005,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2006,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 2,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2006,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2010,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2010,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2011,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2011,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2018,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2018,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2019,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 2,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2019,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.1,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2021,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2021,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2022,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 2,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2022,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2023,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2023,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2024,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2024,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 5,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2025,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 10,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "com ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2025,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 5,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2001,
+  "modo_busca": "padrao",
+  "params": {}
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2001,
+  "modo_busca": "padrao",
+  "params": {}
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2002,
+  "modo_busca": "classe, 5 dobras",
+  "params": {
+   "max_depth": null,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2002,
+  "modo_busca": "classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.1,
+   "max_depth": 3,
+   "n_estimators": 300
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2003,
+  "modo_busca": "classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2003,
+  "modo_busca": "classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2004,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2004,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2005,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2005,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2006,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2006,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2010,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2010,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2011,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2011,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2018,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2018,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2019,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2019,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2021,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 500
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2021,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2022,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2022,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2023,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2023,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2024,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 2,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2024,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "Random Forest",
+  "ano_teste": 2025,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "max_depth": 5,
+   "min_samples_leaf": 4,
+   "n_estimators": 200
+  }
+ },
+ {
+  "variante": "sem ano",
+  "modelo": "XGBoost",
+  "ano_teste": 2025,
+  "modo_busca": "uf+classe, 5 dobras",
+  "params": {
+   "learning_rate": 0.05,
+   "max_depth": 3,
+   "n_estimators": 100
+  }
+ }
+]
